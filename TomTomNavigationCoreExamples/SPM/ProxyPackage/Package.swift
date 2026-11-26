@@ -13,7 +13,7 @@
 import PackageDescription
 
 /// The version for all TomTom SDK dependencies.
-let sdkVersion: Version = "0.75.3"
+let sdkVersion: Version = "0.75.4"
 
 /// Dictionary of all dependencies.
 /// `key`: package name.
