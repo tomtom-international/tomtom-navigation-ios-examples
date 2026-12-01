@@ -1,8 +1,8 @@
 # Simple navigation app using TomTom SDK
 
-**Note:** Navigation SDK for iOS is only available upon request. [Contact us](https://developer.tomtom.com/tomtom-sdk-for-ios/request-access) to get started.
+**Note:** Navigation SDK for iOS is only available upon request. [Contact us](https://docs.tomtom.com/tomtom-sdk-for-ios/request-access) to get started.
 
 This example shows how to build a simple navigation application using the TomTom Navigation SDK for iOS.
 The application displays a map and shows the user’s location. After the user selects a destination with a long press, the app plans a route and draws it on the map. Navigation is started automatically using the route simulation.
 
-For further explanations on the example provided can be found in this [tutorial](https://developer.tomtom.com/navigation/ios/build-a-navigation-app/building-a-navigation-app).
+For further explanations on the example provided can be found in this [tutorial](https://docs.tomtom.com/navigation/ios/build-a-navigation-app/building-a-navigation-app).

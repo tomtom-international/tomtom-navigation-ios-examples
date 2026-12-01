@@ -11,5 +11,8 @@
 /// Use the API key provided by TomTom to start using the SDK.
 enum Keys {
     #warning("Please replace the placeholder TomTom API Key")
+
+    // MARK: Internal
+
     static let tomtomApiKey = "YOUR_TOMTOM_API_KEY"
 }

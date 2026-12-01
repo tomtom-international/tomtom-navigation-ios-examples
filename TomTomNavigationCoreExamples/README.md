@@ -47,9 +47,8 @@ enum Keys {
 
 ### Package Manager
 
-SPM or CocoaPods can be used to install the Navigation SDK. Both configurations are available in the examples. Please navigate to the related directory and find the project setup configuration.
+SPM is used to install the Navigation SDK. Please navigate to the related directory and find the project setup configuration.
 - [Project setup for SPM]
-- [Project setup for CocoaPods]
 
 ### Running the app
 
@@ -69,11 +68,10 @@ You can see the downloaded map when the downloading process finished as below.
 ## Subdirectories
 - [Link to Use Case README]
 
-[TomTom Navigation SDK for iOS]: https://developer.tomtom.com/navigation/ios/introduction/introduction
-[TomTom Developer Portal]: https://developer.tomtom.com/user/me/apps
-[How to get a TomTom API Key]: https://developer.tomtom.com/platform/documentation/dashboard/api-key-management
-[register]: https://developer.tomtom.com/user/register
-[Contact us]: https://developer.tomtom.com/tomtom-sdk-for-ios/request-access
+[TomTom Navigation SDK for iOS]: https://docs.tomtom.com/navigation/ios/introduction/introduction
+[TomTom Developer Portal]: https://docs.tomtom.com/user/me/apps
+[How to get a TomTom API Key]: https://docs.tomtom.com/platform/documentation/dashboard/api-key-management
+[register]: https://docs.tomtom.com/user/register
+[Contact us]: https://docs.tomtom.com/tomtom-sdk-for-ios/request-access
 [Project setup for SPM]: SPM
-[Project setup for CocoaPods]: CocoaPods
 [Link to Use Case README]: TomTomSDKExamples/Examples/UseCase/README.md

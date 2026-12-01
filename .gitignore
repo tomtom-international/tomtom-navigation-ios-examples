@@ -11,9 +11,6 @@ Package.resolved
 Package_template.swift
 .swiftlint.yml
 
-Podfile_template
-Pods/
-
 fastlane/
 project.yml
 TomTomNavigationCoreExamples/TomTomSDKPublicExamplesNavigation.xcodeproj

@@ -37,7 +37,7 @@ import TomTomSDKRoutingCommon
 /// current speed, and speed limit information.
 ///
 /// For more details on this example, check out the tutorial:
-/// https://developer.tomtom.com/navigation/ios/build-a-navigation-app/building-a-navigation-app
+/// https://docs.tomtom.com/navigation/ios/build-a-navigation-app/building-a-navigation-app
 struct OnlineNavigationContent: View {
     var body: some View {
         MainView()
@@ -449,9 +449,9 @@ extension NavigationController {
         let costModel = CostModel(routeType: .fast)
 
         // Use language code from Supported languages list:
-        // https://developer.tomtom.com/routing-api/documentation/routing/calculate-route#supported-languages
+        // https://docs.tomtom.com/routing-api/documentation/routing/calculate-route#supported-languages
         // For voice announcements:
-        let languageCode = Locale.preferredLanguages.first ?? Locale.current.languageCode ?? "en-GB"
+        let languageCode = Locale.preferredLanguages.first ?? Locale.current.language.languageCode?.identifier ?? "en-GB"
         let locale = Locale(identifier: languageCode)
         let guidanceOptions = try TomTomSDKRoutingCommon.GuidanceOptions(
             language: locale,

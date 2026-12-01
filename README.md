@@ -4,17 +4,17 @@ This repository contains a set of individual Xcode projects showcasing features 
 iOS.
 
 For more information,
-please [read the documentation](https://developer.tomtom.com/navigation/ios/introduction/introduction).
+please [read the documentation](https://docs.tomtom.com/navigation/ios/introduction/introduction).
 
 💻 Requirements
 ------------
 > **Note**  TomTom Navigation SDK for iOS is only available upon
-> request. [Contact us](https://developer.tomtom.com/tomtom-sdk-for-ios/request-access "Contact us") to get access.
+> request. [Contact us](https://docs.tomtom.com/tomtom-sdk-for-ios/request-access "Contact us") to get access.
 
 Once you have obtained access, do the following:
 
 * Install Xcode >=16.0.
-* Set the iOS deployment target to at least 15.0.
+* Set the iOS deployment target to at least 16.0.
 
 ## Cloning the repository
 Clone the repository `https://github.com/tomtom-international/tomtom-navigation-ios-examples.git`
