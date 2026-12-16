@@ -13,7 +13,7 @@
 import PackageDescription
 
 /// The version for all TomTom SDK dependencies.
-let sdkVersion: Version = "0.76.2"
+let sdkVersion: Version = "0.75.5"
 
 /// Dictionary of all dependencies.
 /// `key`: package name.
@@ -55,7 +55,7 @@ let targetDependencies: [Target.Dependency] = dependencies
 
 let package = Package(
     name: "SPMDependencies",
-    platforms: [.iOS(.v16)],
+    platforms: [.iOS(.v15)],
     products: [
         .library(name: "TomTomSPMDependencies", type: .static, targets: ["TomTomSPMDependencies"]),
     ],
